@@ -1,0 +1,121 @@
+sku,product_name,category,unit_cost_inr,selling_price_inr,base_monthly_demand
+SKU001,Electronics Item 1,Electronics,1129,1808,159
+SKU002,Electronics Item 2,Electronics,1128,1956,88
+SKU003,Electronics Item 3,Electronics,508,802,201
+SKU004,Electronics Item 4,Electronics,1504,2156,154
+SKU005,Electronics Item 5,Electronics,783,1088,217
+SKU006,Electronics Item 6,Electronics,1551,2509,141
+SKU007,Electronics Item 7,Electronics,2318,3811,197
+SKU008,Electronics Item 8,Electronics,1588,2589,175
+SKU009,Electronics Item 9,Electronics,226,308,101
+SKU010,Electronics Item 10,Electronics,1471,2500,123
+SKU011,Electronics Item 11,Electronics,1102,1905,172
+SKU012,Electronics Item 12,Electronics,622,922,41
+SKU013,Electronics Item 13,Electronics,1616,2514,111
+SKU014,Electronics Item 14,Electronics,1023,1634,61
+SKU015,Electronics Item 15,Electronics,1722,2569,98
+SKU016,Electronics Item 16,Electronics,1269,1730,184
+SKU017,Electronics Item 17,Electronics,1857,2841,114
+SKU018,Electronics Item 18,Electronics,976,1738,215
+SKU019,Electronics Item 19,Electronics,81,116,53
+SKU020,Electronics Item 20,Electronics,1170,2095,141
+SKU021,Electronics Item 21,Electronics,1053,1689,90
+SKU022,Electronics Item 22,Electronics,1886,2775,62
+SKU023,Electronics Item 23,Electronics,802,1088,144
+SKU024,Electronics Item 24,Electronics,1838,2578,103
+SKU025,FMCG Item 1,FMCG,1720,1930,1352
+SKU026,FMCG Item 2,FMCG,1929,2239,1545
+SKU027,FMCG Item 3,FMCG,517,639,668
+SKU028,FMCG Item 4,FMCG,1052,1271,1208
+SKU029,FMCG Item 5,FMCG,1056,1234,952
+SKU030,FMCG Item 6,FMCG,2085,2802,1613
+SKU031,FMCG Item 7,FMCG,785,1038,831
+SKU032,FMCG Item 8,FMCG,514,693,1632
+SKU033,FMCG Item 9,FMCG,1569,1793,699
+SKU034,FMCG Item 10,FMCG,574,676,1649
+SKU035,FMCG Item 11,FMCG,843,1001,550
+SKU036,FMCG Item 12,FMCG,252,294,1703
+SKU037,FMCG Item 13,FMCG,643,809,1161
+SKU038,FMCG Item 14,FMCG,1523,1750,1602
+SKU039,FMCG Item 15,FMCG,1202,1505,1190
+SKU040,FMCG Item 16,FMCG,504,582,867
+SKU041,FMCG Item 17,FMCG,1977,2327,788
+SKU042,FMCG Item 18,FMCG,447,565,1534
+SKU043,FMCG Item 19,FMCG,536,717,1388
+SKU044,FMCG Item 20,FMCG,1480,1801,612
+SKU045,FMCG Item 21,FMCG,332,410,922
+SKU046,FMCG Item 22,FMCG,633,811,926
+SKU047,FMCG Item 23,FMCG,1056,1402,1405
+SKU048,FMCG Item 24,FMCG,760,881,540
+SKU049,Apparel Item 1,Apparel,373,704,424
+SKU050,Apparel Item 2,Apparel,2057,4049,233
+SKU051,Apparel Item 3,Apparel,572,1229,473
+SKU052,Apparel Item 4,Apparel,118,207,318
+SKU053,Apparel Item 5,Apparel,657,1069,234
+SKU054,Apparel Item 6,Apparel,935,1816,157
+SKU055,Apparel Item 7,Apparel,293,493,320
+SKU056,Apparel Item 8,Apparel,2354,4694,443
+SKU057,Apparel Item 9,Apparel,1290,2796,392
+SKU058,Apparel Item 10,Apparel,161,259,273
+SKU059,Apparel Item 11,Apparel,1706,3715,100
+SKU060,Apparel Item 12,Apparel,1468,2414,124
+SKU061,Apparel Item 13,Apparel,1774,3177,127
+SKU062,Apparel Item 14,Apparel,254,489,467
+SKU063,Apparel Item 15,Apparel,183,395,467
+SKU064,Apparel Item 16,Apparel,1712,3554,264
+SKU065,Apparel Item 17,Apparel,896,1801,129
+SKU066,Apparel Item 18,Apparel,2100,3885,494
+SKU067,Apparel Item 19,Apparel,150,284,97
+SKU068,Apparel Item 20,Apparel,1529,2797,388
+SKU069,Apparel Item 21,Apparel,108,177,136
+SKU070,Apparel Item 22,Apparel,1563,3432,303
+SKU071,Apparel Item 23,Apparel,1769,3242,466
+SKU072,Apparel Item 24,Apparel,1690,3168,326
+SKU073,Home & Kitchen Item 1,Home & Kitchen,2025,2919,323
+SKU074,Home & Kitchen Item 2,Home & Kitchen,149,253,306
+SKU075,Home & Kitchen Item 3,Home & Kitchen,131,246,117
+SKU076,Home & Kitchen Item 4,Home & Kitchen,1233,2105,308
+SKU077,Home & Kitchen Item 5,Home & Kitchen,673,946,214
+SKU078,Home & Kitchen Item 6,Home & Kitchen,412,702,325
+SKU079,Home & Kitchen Item 7,Home & Kitchen,473,876,286
+SKU080,Home & Kitchen Item 8,Home & Kitchen,1236,1879,267
+SKU081,Home & Kitchen Item 9,Home & Kitchen,1624,2434,280
+SKU082,Home & Kitchen Item 10,Home & Kitchen,1944,3455,162
+SKU083,Home & Kitchen Item 11,Home & Kitchen,2122,3378,222
+SKU084,Home & Kitchen Item 12,Home & Kitchen,566,830,239
+SKU085,Home & Kitchen Item 13,Home & Kitchen,2022,3688,92
+SKU086,Home & Kitchen Item 14,Home & Kitchen,2284,3513,146
+SKU087,Home & Kitchen Item 15,Home & Kitchen,341,557,169
+SKU088,Home & Kitchen Item 16,Home & Kitchen,2007,3193,326
+SKU089,Home & Kitchen Item 17,Home & Kitchen,1225,1908,291
+SKU090,Home & Kitchen Item 18,Home & Kitchen,823,1493,202
+SKU091,Home & Kitchen Item 19,Home & Kitchen,2104,2989,203
+SKU092,Home & Kitchen Item 20,Home & Kitchen,1403,2180,348
+SKU093,Home & Kitchen Item 21,Home & Kitchen,124,182,292
+SKU094,Home & Kitchen Item 22,Home & Kitchen,520,927,196
+SKU095,Home & Kitchen Item 23,Home & Kitchen,630,926,84
+SKU096,Home & Kitchen Item 24,Home & Kitchen,2362,3442,115
+SKU097,Grocery Item 1,Grocery,1541,1835,2153
+SKU098,Grocery Item 2,Grocery,935,1022,905
+SKU099,Grocery Item 3,Grocery,542,629,865
+SKU100,Grocery Item 4,Grocery,1736,2097,1595
+SKU101,Grocery Item 5,Grocery,1736,1927,1057
+SKU102,Grocery Item 6,Grocery,1886,2209,1565
+SKU103,Grocery Item 7,Grocery,1240,1549,826
+SKU104,Grocery Item 8,Grocery,992,1204,958
+SKU105,Grocery Item 9,Grocery,282,349,1979
+SKU106,Grocery Item 10,Grocery,980,1133,903
+SKU107,Grocery Item 11,Grocery,1531,1890,1271
+SKU108,Grocery Item 12,Grocery,1356,1614,1529
+SKU109,Grocery Item 13,Grocery,1928,2391,1449
+SKU110,Grocery Item 14,Grocery,837,1043,702
+SKU111,Grocery Item 15,Grocery,1754,2138,1814
+SKU112,Grocery Item 16,Grocery,2224,2448,996
+SKU113,Grocery Item 17,Grocery,2167,2701,1134
+SKU114,Grocery Item 18,Grocery,1325,1609,1156
+SKU115,Grocery Item 19,Grocery,687,825,532
+SKU116,Grocery Item 20,Grocery,888,971,1402
+SKU117,Grocery Item 21,Grocery,873,1005,1063
+SKU118,Grocery Item 22,Grocery,1210,1312,2157
+SKU119,Grocery Item 23,Grocery,2092,2411,571
+SKU120,Grocery Item 24,Grocery,481,546,2113
