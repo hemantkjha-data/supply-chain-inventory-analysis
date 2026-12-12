@@ -1,0 +1,22 @@
+{
+  "abc_counts": {
+    "A": 33,
+    "B": 31,
+    "C": 56
+  },
+  "risk_by_warehouse": {
+    "Bengaluru": 5,
+    "Pune": 5,
+    "Delhi NCR": 6,
+    "Hyderabad": 4,
+    "Mumbai": 5
+  },
+  "dead_stock_value_inr": 210294088,
+  "category_margin_pct": {
+    "Electronics": 36.08407515146213,
+    "FMCG": 17.76139869729174,
+    "Apparel": 48.417124744212174,
+    "Home & Kitchen": 36.84502787588014,
+    "Grocery": 15.288404145640024
+  }
+}
